@@ -1,4 +1,6 @@
-# MobiToken by MobiCard - curl
+# Tokenization API
+## MobiToken by MobiCard
+### cURL
 
 Use this multi-platform API to reduce your PCI compliance footprint by tokenizing payment card information. Store only tokens instead of actual card data, and detokenize when needed for payment processing.
 
